@@ -37,10 +37,10 @@
   version/help/rules output and auditable resolution traces.
 - Verdict: **UNANIMOUS PASS** from the Specification, Adversarial and Output-Integrity Jurors.
 
-## Phase 6 — Release (in progress)
+## Phase 6 — Release (complete)
 
-- Create the public repository under `yazilimbaysoz-svg`.
-- Apply a crisp description and ecosystem topics.
-- Write the machine-readable factory result.
+- Created the public repository under `yazilimbaysoz-svg`.
+- Applied a crisp description and ecosystem topics.
+- Wrote the machine-readable factory result.
 
 Baysöz Labs <baysozlabs@proton.me>
