@@ -1,0 +1,46 @@
+# Baysöz Labs <baysozlabs@proton.me>
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "baysoz-indexproof"
+version = "0.1.0"
+description = "Offline OCI image-index resolution and deployment-readiness conformance gate by Baysöz Labs <baysozlabs@proton.me>"
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Baysöz Labs", email = "baysozlabs@proton.me" }]
+keywords = ["oci", "image-index", "supply-chain", "sarif", "devops", "ci-gate"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: System :: Systems Administration",
+]
+dependencies = ["PyYAML>=6.0.2"]
+
+[project.scripts]
+baysoz-indexproof = "baysoz_indexproof.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yazilimbaysoz-svg/baysoz-indexproof"
+Issues = "https://github.com/yazilimbaysoz-svg/baysoz-indexproof/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/baysoz_indexproof"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "S", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,10 @@
+# Baysöz Labs <baysozlabs@proton.me>
+# Semgrep must inspect project sources only, never installed dependencies.
+.venv/
+venv/
+**/__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
